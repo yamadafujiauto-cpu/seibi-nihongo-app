@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "title": "せいび にほんご",
+    "subtitle": "自動車・トラック整備 日本語",
+    "source": "薮田さんからの指示（PDF）＋ 追加教材",
+    "bridgeLang": "en",
+    "note": "意味は英語（橋渡し言語）。translations に各母国語（si/ne/my）を追記すると母国語表示に対応できます。",
+    "version": 1
+  },
+
+  "routine": {
+    "title": "今日の30分メニュー",
+    "steps": [
+      { "min": 5,  "icon": "🗣️", "label": "声出し（あいさつ）",   "go": "#/phrases/0", "desc": "あいさつフレーズを聞いて、まねして言う" },
+      { "min": 10, "icon": "📒", "label": "今日の単語",           "go": "#/vocab",     "desc": "カテゴリを1つ選び、音声を聞いて言う" },
+      { "min": 10, "icon": "🔧", "label": "現場の会話シャドーイング", "go": "#/dialogues", "desc": "会話を1つ選び、ロールプレイで練習" },
+      { "min": 5,  "icon": "✅", "label": "聞き取りクイズ",       "go": "#/quiz",      "desc": "音声を聞いて意味を当てる" }
+    ]
+  },
+
+  "vocab": [
+    {
+      "group": "あいさつ・基本",
+      "icon": "🙂",
+      "items": [
+        { "ja": "おはようございます", "kana": "おはようございます", "romaji": "ohayou gozaimasu", "en": "Good morning" },
+        { "ja": "お疲れさまです", "kana": "おつかれさまです", "romaji": "otsukaresama desu", "en": "Good work / Hello (to coworkers)" },
+        { "ja": "お願いします", "kana": "おねがいします", "romaji": "onegai shimasu", "en": "Please (do it)" },
+        { "ja": "ありがとうございます", "kana": "ありがとうございます", "romaji": "arigatou gozaimasu", "en": "Thank you" },
+        { "ja": "すみません", "kana": "すみません", "romaji": "sumimasen", "en": "Excuse me / Sorry" },
+        { "ja": "はい", "kana": "はい", "romaji": "hai", "en": "Yes" },
+        { "ja": "いいえ", "kana": "いいえ", "romaji": "iie", "en": "No" },
+        { "ja": "分かりました", "kana": "わかりました", "romaji": "wakarimashita", "en": "I understand / OK" },
+        { "ja": "分かりません", "kana": "わかりません", "romaji": "wakarimasen", "en": "I don't understand" },
+        { "ja": "もう一度お願いします", "kana": "もういちどおねがいします", "romaji": "mou ichido onegai shimasu", "en": "Once more, please" },
+        { "ja": "ゆっくりお願いします", "kana": "ゆっくりおねがいします", "romaji": "yukkuri onegai shimasu", "en": "Slowly, please" },
+        { "ja": "ちょっと待ってください", "kana": "ちょっとまってください", "romaji": "chotto matte kudasai", "en": "Please wait a moment" },
+        { "ja": "大丈夫です", "kana": "だいじょうぶです", "romaji": "daijoubu desu", "en": "It's OK / I'm fine" },
+        { "ja": "教えてください", "kana": "おしえてください", "romaji": "oshiete kudasai", "en": "Please tell / teach me" },
+        { "ja": "手伝ってください", "kana": "てつだってください", "romaji": "tetsudatte kudasai", "en": "Please help me" }
+      ]
+    },
+    {
+      "group": "指示・動作（よく言われる）",
+      "icon": "👉",
+      "items": [
+        { "ja": "持ってくる", "kana": "もってくる", "romaji": "motte kuru", "en": "to bring" },
+        { "ja": "伝える", "kana": "つたえる", "romaji": "tsutaeru", "en": "to tell / convey" },
+        { "ja": "点検する", "kana": "てんけんする", "romaji": "tenken suru", "en": "to inspect" },
+        { "ja": "確認する", "kana": "かくにんする", "romaji": "kakunin suru", "en": "to check / confirm" },
+        { "ja": "交換する", "kana": "こうかんする", "romaji": "koukan suru", "en": "to replace / exchange" },
+        { "ja": "修理する", "kana": "しゅうりする", "romaji": "shuuri suru", "en": "to repair" },
+        { "ja": "外す", "kana": "はずす", "romaji": "hazusu", "en": "to remove / detach" },
+        { "ja": "付ける", "kana": "つける", "romaji": "tsukeru", "en": "to attach / put on" },
+        { "ja": "締める", "kana": "しめる", "romaji": "shimeru", "en": "to tighten" },
+        { "ja": "緩める", "kana": "ゆるめる", "romaji": "yurumeru", "en": "to loosen" },
+        { "ja": "上げる", "kana": "あげる", "romaji": "ageru", "en": "to raise / lift" },
+        { "ja": "下げる", "kana": "さげる", "romaji": "sageru", "en": "to lower" },
+        { "ja": "回す", "kana": "まわす", "romaji": "mawasu", "en": "to turn / rotate" },
+        { "ja": "押す", "kana": "おす", "romaji": "osu", "en": "to push" },
+        { "ja": "引く", "kana": "ひく", "romaji": "hiku", "en": "to pull" },
+        { "ja": "測る", "kana": "はかる", "romaji": "hakaru", "en": "to measure" },
+        { "ja": "入れる", "kana": "いれる", "romaji": "ireru", "en": "to put in / fill" },
+        { "ja": "抜く", "kana": "ぬく", "romaji": "nuku", "en": "to drain / pull out" },
+        { "ja": "洗う", "kana": "あらう", "romaji": "arau", "en": "to wash" },
+        { "ja": "拭く", "kana": "ふく", "romaji": "fuku", "en": "to wipe" },
+        { "ja": "運ぶ", "kana": "はこぶ", "romaji": "hakobu", "en": "to carry" },
+        { "ja": "終わらせる", "kana": "おわらせる", "romaji": "owaraseru", "en": "to finish (it)" },
+        { "ja": "気をつける", "kana": "きをつける", "romaji": "ki wo tsukeru", "en": "to be careful" }
+      ]
+    },
+    {
+      "group": "工具",
+      "icon": "🛠️",
+      "items": [
+        { "ja": "工具", "kana": "こうぐ", "romaji": "kougu", "en": "tool" },
+        { "ja": "スパナ", "kana": "スパナ", "romaji": "supana", "en": "spanner / open-end wrench" },
+        { "ja": "メガネレンチ", "kana": "メガネレンチ", "romaji": "megane renchi", "en": "box-end wrench" },
+        { "ja": "ソケット", "kana": "ソケット", "romaji": "soketto", "en": "socket" },
+        { "ja": "ラチェット", "kana": "ラチェット", "romaji": "racchetto", "en": "ratchet" },
+        { "ja": "トルクレンチ", "kana": "トルクレンチ", "romaji": "toruku renchi", "en": "torque wrench" },
+        { "ja": "プラスドライバー", "kana": "プラスドライバー", "romaji": "purasu doraibaa", "en": "Phillips (+) screwdriver" },
+        { "ja": "マイナスドライバー", "kana": "マイナスドライバー", "romaji": "mainasu doraibaa", "en": "flathead (−) screwdriver" },
+        { "ja": "ハンマー", "kana": "ハンマー", "romaji": "hanmaa", "en": "hammer" },
+        { "ja": "ペンチ", "kana": "ペンチ", "romaji": "penchi", "en": "pliers" },
+        { "ja": "インパクトレンチ", "kana": "インパクトレンチ", "romaji": "inpakuto renchi", "en": "impact wrench" },
+        { "ja": "エアガン", "kana": "エアガン", "romaji": "eagan", "en": "air gun (blow gun)" },
+        { "ja": "ジャッキ", "kana": "ジャッキ", "romaji": "jakki", "en": "jack" },
+        { "ja": "リフト", "kana": "リフト", "romaji": "rifuto", "en": "(vehicle) lift" },
+        { "ja": "ウマ（リジッドラック）", "kana": "ウマ", "romaji": "uma", "en": "jack stand" },
+        { "ja": "テスター", "kana": "テスター", "romaji": "tesutaa", "en": "tester / multimeter" },
+        { "ja": "ゲージ", "kana": "ゲージ", "romaji": "geeji", "en": "gauge" },
+        { "ja": "ノギス", "kana": "ノギス", "romaji": "nogisu", "en": "vernier calipers" },
+        { "ja": "ウエス", "kana": "ウエス", "romaji": "uesu", "en": "rag / shop cloth" }
+      ]
+    },
+    {
+      "group": "部品",
+      "icon": "⚙️",
+      "items": [
+        { "ja": "部品", "kana": "ぶひん", "romaji": "buhin", "en": "part" },
+        { "ja": "エンジン", "kana": "エンジン", "romaji": "enjin", "en": "engine" },
+        { "ja": "エンジンオイル", "kana": "エンジンオイル", "romaji": "enjin oiru", "en": "engine oil" },
+        { "ja": "オイルフィルター", "kana": "オイルフィルター", "romaji": "oiru firutaa", "en": "oil filter" },
+        { "ja": "タイヤ", "kana": "タイヤ", "romaji": "taiya", "en": "tire" },
+        { "ja": "ホイール", "kana": "ホイール", "romaji": "hoiiru", "en": "wheel" },
+        { "ja": "ブレーキ", "kana": "ブレーキ", "romaji": "bureeki", "en": "brake" },
+        { "ja": "ブレーキパッド", "kana": "ブレーキパッド", "romaji": "bureeki paddo", "en": "brake pad" },
+        { "ja": "ブレーキライニング", "kana": "ブレーキライニング", "romaji": "bureeki rainingu", "en": "brake lining (drum)" },
+        { "ja": "ブレーキフルード", "kana": "ブレーキフルード", "romaji": "bureeki furuudo", "en": "brake fluid" },
+        { "ja": "ファンベルト", "kana": "ファンベルト", "romaji": "fan beruto", "en": "fan belt" },
+        { "ja": "バッテリー", "kana": "バッテリー", "romaji": "batterii", "en": "battery" },
+        { "ja": "ラジエーター", "kana": "ラジエーター", "romaji": "rajieetaa", "en": "radiator" },
+        { "ja": "冷却水（クーラント）", "kana": "れいきゃくすい", "romaji": "reikyakusui", "en": "coolant" },
+        { "ja": "スパークプラグ", "kana": "スパークプラグ", "romaji": "supaaku puragu", "en": "spark plug" },
+        { "ja": "マフラー", "kana": "マフラー", "romaji": "mafuraa", "en": "muffler / exhaust" },
+        { "ja": "クラッチ", "kana": "クラッチ", "romaji": "kuracchi", "en": "clutch" },
+        { "ja": "ミッション", "kana": "ミッション", "romaji": "misshon", "en": "transmission" },
+        { "ja": "サスペンション", "kana": "サスペンション", "romaji": "sasupenshon", "en": "suspension" },
+        { "ja": "ヘッドライト", "kana": "ヘッドライト", "romaji": "heddoraito", "en": "headlight" },
+        { "ja": "ウインカー", "kana": "ウインカー", "romaji": "uinkaa", "en": "turn signal" },
+        { "ja": "ワイパー", "kana": "ワイパー", "romaji": "waipaa", "en": "wiper" },
+        { "ja": "エアクリーナー", "kana": "エアクリーナー", "romaji": "eakuriinaa", "en": "air cleaner / filter" },
+        { "ja": "ボルト", "kana": "ボルト", "romaji": "boruto", "en": "bolt" },
+        { "ja": "ナット", "kana": "ナット", "romaji": "natto", "en": "nut" },
+        { "ja": "ワッシャー", "kana": "ワッシャー", "romaji": "wasshaa", "en": "washer" },
+        { "ja": "ねじ", "kana": "ねじ", "romaji": "neji", "en": "screw" },
+        { "ja": "パッキン", "kana": "パッキン", "romaji": "pakkin", "en": "gasket / packing" },
+        { "ja": "ホース", "kana": "ホース", "romaji": "hoosu", "en": "hose" }
+      ]
+    },
+    {
+      "group": "点検・車検",
+      "icon": "📋",
+      "items": [
+        { "ja": "整備", "kana": "せいび", "romaji": "seibi", "en": "maintenance / service" },
+        { "ja": "点検", "kana": "てんけん", "romaji": "tenken", "en": "inspection" },
+        { "ja": "車検", "kana": "しゃけん", "romaji": "shaken", "en": "vehicle inspection (shaken)" },
+        { "ja": "法定点検", "kana": "ほうていてんけん", "romaji": "houtei tenken", "en": "statutory inspection" },
+        { "ja": "スケジュール点検", "kana": "スケジュールてんけん", "romaji": "sukejuuru tenken", "en": "scheduled inspection" },
+        { "ja": "指示書", "kana": "しじしょ", "romaji": "shijisho", "en": "work order / instruction sheet" },
+        { "ja": "残量", "kana": "ざんりょう", "romaji": "zanryou", "en": "remaining amount" },
+        { "ja": "摩耗", "kana": "まもう", "romaji": "mamou", "en": "wear" },
+        { "ja": "亀裂（ひび）", "kana": "きれつ", "romaji": "kiretsu", "en": "crack" },
+        { "ja": "漏れ", "kana": "もれ", "romaji": "more", "en": "leak" },
+        { "ja": "オイル漏れ", "kana": "オイルもれ", "romaji": "oiru more", "en": "oil leak" },
+        { "ja": "異音", "kana": "いおん", "romaji": "ion", "en": "abnormal noise" },
+        { "ja": "状態", "kana": "じょうたい", "romaji": "joutai", "en": "condition / state" },
+        { "ja": "交換時期", "kana": "こうかんじき", "romaji": "koukan jiki", "en": "time to replace" },
+        { "ja": "半分以上", "kana": "はんぶんいじょう", "romaji": "hanbun ijou", "en": "more than half" },
+        { "ja": "半分以下", "kana": "はんぶんいか", "romaji": "hanbun ika", "en": "less than half" }
+      ]
+    },
+    {
+      "group": "状態・形容詞",
+      "icon": "📐",
+      "items": [
+        { "ja": "新しい", "kana": "あたらしい", "romaji": "atarashii", "en": "new" },
+        { "ja": "古い", "kana": "ふるい", "romaji": "furui", "en": "old" },
+        { "ja": "いい", "kana": "いい", "romaji": "ii", "en": "good" },
+        { "ja": "悪い", "kana": "わるい", "romaji": "warui", "en": "bad" },
+        { "ja": "大きい", "kana": "おおきい", "romaji": "ookii", "en": "big" },
+        { "ja": "小さい", "kana": "ちいさい", "romaji": "chiisai", "en": "small" },
+        { "ja": "多い", "kana": "おおい", "romaji": "ooi", "en": "many / a lot" },
+        { "ja": "少ない", "kana": "すくない", "romaji": "sukunai", "en": "few / little" },
+        { "ja": "重い", "kana": "おもい", "romaji": "omoi", "en": "heavy" },
+        { "ja": "軽い", "kana": "かるい", "romaji": "karui", "en": "light" },
+        { "ja": "危ない", "kana": "あぶない", "romaji": "abunai", "en": "dangerous" },
+        { "ja": "汚い", "kana": "きたない", "romaji": "kitanai", "en": "dirty" },
+        { "ja": "きれい", "kana": "きれい", "romaji": "kirei", "en": "clean / beautiful" },
+        { "ja": "正しい", "kana": "ただしい", "romaji": "tadashii", "en": "correct" },
+        { "ja": "足りない", "kana": "たりない", "romaji": "tarinai", "en": "not enough" },
+        { "ja": "きつい", "kana": "きつい", "romaji": "kitsui", "en": "tight" },
+        { "ja": "緩い", "kana": "ゆるい", "romaji": "yurui", "en": "loose" }
+      ]
+    },
+    {
+      "group": "数・時間",
+      "icon": "🕐",
+      "items": [
+        { "ja": "今日", "kana": "きょう", "romaji": "kyou", "en": "today" },
+        { "ja": "明日", "kana": "あした", "romaji": "ashita", "en": "tomorrow" },
+        { "ja": "午前", "kana": "ごぜん", "romaji": "gozen", "en": "morning / a.m." },
+        { "ja": "午後", "kana": "ごご", "romaji": "gogo", "en": "afternoon / p.m." },
+        { "ja": "お昼", "kana": "おひる", "romaji": "ohiru", "en": "noon / lunchtime" },
+        { "ja": "定時", "kana": "ていじ", "romaji": "teiji", "en": "regular finishing time" },
+        { "ja": "何時", "kana": "なんじ", "romaji": "nanji", "en": "what time" },
+        { "ja": "〜時", "kana": "〜じ", "romaji": "~ji", "en": "o'clock" },
+        { "ja": "〜分", "kana": "〜ふん", "romaji": "~fun", "en": "minute(s)" },
+        { "ja": "ミリ", "kana": "ミリ", "romaji": "miri", "en": "millimeter (mm)" },
+        { "ja": "キロ", "kana": "キロ", "romaji": "kiro", "en": "kilo (kg / km)" }
+      ]
+    }
+  ],
+
+  "phrases": [
+    {
+      "group": "あいさつ・声出し",
+      "icon": "🗣️",
+      "items": [
+        { "ja": "おはようございます。今日もお願いします。", "kana": "おはようございます。きょうもおねがいします。", "romaji": "ohayou gozaimasu. kyou mo onegai shimasu.", "en": "Good morning. Looking forward to working today." },
+        { "ja": "お疲れさまです。", "kana": "おつかれさまです。", "romaji": "otsukaresama desu.", "en": "Good work. (greeting any time)" },
+        { "ja": "お先に失礼します。", "kana": "おさきにしつれいします。", "romaji": "osaki ni shitsurei shimasu.", "en": "Excuse me for leaving first. (when going home)" },
+        { "ja": "すみません、もう一度お願いします。", "kana": "すみません、もういちどおねがいします。", "romaji": "sumimasen, mou ichido onegai shimasu.", "en": "Sorry, once more please." },
+        { "ja": "ゆっくり話してください。", "kana": "ゆっくりはなしてください。", "romaji": "yukkuri hanashite kudasai.", "en": "Please speak slowly." },
+        { "ja": "この日本語の意味が分かりません。", "kana": "このにほんごのいみがわかりません。", "romaji": "kono nihongo no imi ga wakarimasen.", "en": "I don't understand this Japanese." }
+      ]
+    },
+    {
+      "group": "薮田さんからの指示（聞いて分かる）",
+      "icon": "📥",
+      "items": [
+        { "ja": "フロントから指示書を持ってきてください。", "kana": "フロントからしじしょをもってきてください。", "romaji": "furonto kara shijisho wo motte kite kudasai.", "en": "Bring the work order from the front desk." },
+        { "ja": "フロントの○○さんに○○を伝えてください。", "kana": "フロントの○○さんに○○をつたえてください。", "romaji": "furonto no ○○-san ni ○○ wo tsutaete kudasai.", "en": "Tell Mr./Ms. ○○ at the front desk about ○○." },
+        { "ja": "スケジュール点検をお願いします。", "kana": "スケジュールてんけんをおねがいします。", "romaji": "sukejuuru tenken wo onegai shimasu.", "en": "Please do the scheduled inspection." },
+        { "ja": "法定（3・6・12か月）点検をお願いします。", "kana": "ほうてい（3・6・12かげつ）てんけんをおねがいします。", "romaji": "houtei (3, 6, 12-kagetsu) tenken wo onegai shimasu.", "en": "Please do the statutory (3/6/12-month) inspection." },
+        { "ja": "車検をお願いします。", "kana": "しゃけんをおねがいします。", "romaji": "shaken wo onegai shimasu.", "en": "Please do the vehicle inspection (shaken)." },
+        { "ja": "お昼12時までに終わらせてください。", "kana": "おひる12じまでにおわらせてください。", "romaji": "ohiru 12-ji made ni owarasete kudasai.", "en": "Please finish by noon (12:00)." },
+        { "ja": "○時までに終わらせてください。", "kana": "○じまでにおわらせてください。", "romaji": "○-ji made ni owarasete kudasai.", "en": "Please finish by ○ o'clock." },
+        { "ja": "定時までに終わらせてください。", "kana": "ていじまでにおわらせてください。", "romaji": "teiji made ni owarasete kudasai.", "en": "Please finish by the end of the shift." },
+        { "ja": "何時に終わりますか。", "kana": "なんじにおわりますか。", "romaji": "nanji ni owarimasu ka.", "en": "What time will you finish?" },
+        { "ja": "ブレーキはブレーキパッドですか、ブレーキライニングですか。", "kana": "ブレーキはブレーキパッドですか、ブレーキライニングですか。", "romaji": "bureeki wa bureeki paddo desu ka, bureeki rainingu desu ka.", "en": "Is the brake a (disc) pad type or a (drum) lining type?" },
+        { "ja": "ブレーキパッドの残量は半分以上でしたか。", "kana": "ブレーキパッドのざんりょうははんぶんいじょうでしたか。", "romaji": "bureeki paddo no zanryou wa hanbun ijou deshita ka.", "en": "Was the remaining brake pad more than half?" },
+        { "ja": "ファンベルトの状態はどうでしたか。亀裂はありませんでしたか。", "kana": "ファンベルトのじょうたいはどうでしたか。きれつはありませんでしたか。", "romaji": "fan beruto no joutai wa dou deshita ka. kiretsu wa arimasen deshita ka.", "en": "How was the fan belt? Were there any cracks?" },
+        { "ja": "交換したほうが良い部品はありましたか。", "kana": "こうかんしたほうがよいぶひんはありましたか。", "romaji": "koukan shita hou ga yoi buhin wa arimashita ka.", "en": "Were there any parts that should be replaced?" }
+      ]
+    },
+    {
+      "group": "自分から言える返事（報告）",
+      "icon": "📤",
+      "items": [
+        { "ja": "はい、分かりました。", "kana": "はい、わかりました。", "romaji": "hai, wakarimashita.", "en": "Yes, understood." },
+        { "ja": "○時に終わります。", "kana": "○じにおわります。", "romaji": "○-ji ni owarimasu.", "en": "I will finish at ○ o'clock." },
+        { "ja": "終わりました。", "kana": "おわりました。", "romaji": "owarimashita.", "en": "It's finished." },
+        { "ja": "まだ終わっていません。もう少しかかります。", "kana": "まだおわっていません。もうすこしかかります。", "romaji": "mada owatte imasen. mou sukoshi kakarimasu.", "en": "Not finished yet. It will take a little more time." },
+        { "ja": "ブレーキパッドの残量は半分以下でした。", "kana": "ブレーキパッドのざんりょうははんぶんいかでした。", "romaji": "bureeki paddo no zanryou wa hanbun ika deshita.", "en": "The remaining brake pad was less than half." },
+        { "ja": "ファンベルトに亀裂がありました。", "kana": "ファンベルトにきれつがありました。", "romaji": "fan beruto ni kiretsu ga arimashita.", "en": "There was a crack in the fan belt." },
+        { "ja": "交換したほうが良いと思います。", "kana": "こうかんしたほうがよいとおもいます。", "romaji": "koukan shita hou ga yoi to omoimasu.", "en": "I think it should be replaced." },
+        { "ja": "この部品を交換してもいいですか。", "kana": "このぶひんをこうかんしてもいいですか。", "romaji": "kono buhin wo koukan shite mo ii desu ka.", "en": "May I replace this part?" },
+        { "ja": "確認してきます。", "kana": "かくにんしてきます。", "romaji": "kakunin shite kimasu.", "en": "I'll go and check." },
+        { "ja": "部品が足りません。", "kana": "ぶひんがたりません。", "romaji": "buhin ga tarimasen.", "en": "We don't have enough parts." },
+        { "ja": "工具を貸してください。", "kana": "こうぐをかしてください。", "romaji": "kougu wo kashite kudasai.", "en": "Please lend me the tool." },
+        { "ja": "オイルが漏れています。", "kana": "オイルがもれています。", "romaji": "oiru ga morete imasu.", "en": "Oil is leaking." },
+        { "ja": "異音がします。", "kana": "いおんがします。", "romaji": "ion ga shimasu.", "en": "There is an abnormal noise." },
+        { "ja": "手伝ってもらえますか。", "kana": "てつだってもらえますか。", "romaji": "tetsudatte moraemasu ka.", "en": "Could you help me?" }
+      ]
+    }
+  ],
+
+  "dialogues": [
+    {
+      "id": 1,
+      "title": "朝の指示",
+      "context": "朝、先輩から今日の仕事の指示を受けます。あなた＝自分。",
+      "yourRole": "自分",
+      "lines": [
+        { "speaker": "先輩", "ja": "おはようございます。", "kana": "おはようございます。", "en": "Good morning." },
+        { "speaker": "自分", "ja": "おはようございます。", "kana": "おはようございます。", "en": "Good morning." },
+        { "speaker": "先輩", "ja": "フロントから指示書を持ってきてください。", "kana": "フロントからしじしょをもってきてください。", "en": "Bring the work order from the front desk." },
+        { "speaker": "自分", "ja": "はい、分かりました。", "kana": "はい、わかりました。", "en": "Yes, understood." },
+        { "speaker": "先輩", "ja": "この車、スケジュール点検をお願いします。お昼12時までに終わらせてください。", "kana": "このくるま、スケジュールてんけんをおねがいします。おひる12じまでにおわらせてください。", "en": "Please do the scheduled inspection on this car. Finish by noon." },
+        { "speaker": "自分", "ja": "はい。12時までですね。分かりました。", "kana": "はい。12じまでですね。わかりました。", "en": "Yes. By 12:00, right? Understood." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ブレーキ点検の報告",
+      "context": "ブレーキの点検が終わって、先輩に報告します。",
+      "yourRole": "自分",
+      "lines": [
+        { "speaker": "先輩", "ja": "ブレーキの点検は終わりましたか。", "kana": "ブレーキのてんけんはおわりましたか。", "en": "Have you finished the brake inspection?" },
+        { "speaker": "自分", "ja": "はい、終わりました。", "kana": "はい、おわりました。", "en": "Yes, it's finished." },
+        { "speaker": "先輩", "ja": "ブレーキパッドの残量は半分以上でしたか。", "kana": "ブレーキパッドのざんりょうははんぶんいじょうでしたか。", "en": "Was the brake pad more than half remaining?" },
+        { "speaker": "自分", "ja": "いいえ、半分以下でした。交換したほうが良いと思います。", "kana": "いいえ、はんぶんいかでした。こうかんしたほうがよいとおもいます。", "en": "No, less than half. I think it should be replaced." },
+        { "speaker": "先輩", "ja": "分かりました。交換してください。", "kana": "わかりました。こうかんしてください。", "en": "Understood. Please replace it." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "聞き取れない時",
+      "context": "指示が聞き取れない時の、上手な聞き返し方です。",
+      "yourRole": "自分",
+      "lines": [
+        { "speaker": "先輩", "ja": "このファンベルト、亀裂があるか確認して。", "kana": "このファンベルト、きれつがあるかかくにんして。", "en": "Check if this fan belt has any cracks." },
+        { "speaker": "自分", "ja": "すみません、もう一度お願いします。", "kana": "すみません、もういちどおねがいします。", "en": "Sorry, once more please." },
+        { "speaker": "先輩", "ja": "ファンベルトに、ひび、ありますか。", "kana": "ファンベルトに、ひび、ありますか。", "en": "The fan belt — does it have cracks?" },
+        { "speaker": "自分", "ja": "ああ、分かりました。確認します。", "kana": "ああ、わかりました。かくにんします。", "en": "Ah, understood. I'll check." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ファンベルトの報告",
+      "context": "点検の結果と、交換の提案を報告します。",
+      "yourRole": "自分",
+      "lines": [
+        { "speaker": "先輩", "ja": "ファンベルトの状態はどうでしたか。", "kana": "ファンベルトのじょうたいはどうでしたか。", "en": "How was the fan belt's condition?" },
+        { "speaker": "自分", "ja": "ファンベルトに亀裂がありました。", "kana": "ファンベルトにきれつがありました。", "en": "There was a crack in the fan belt." },
+        { "speaker": "先輩", "ja": "そうですか。交換したほうが良い部品はほかにありましたか。", "kana": "そうですか。こうかんしたほうがよいぶひんはほかにありましたか。", "en": "I see. Were there other parts that should be replaced?" },
+        { "speaker": "自分", "ja": "はい。スパークプラグも交換したほうが良いと思います。", "kana": "はい。スパークプラグもこうかんしたほうがよいとおもいます。", "en": "Yes. I think the spark plugs should be replaced too." }
+      ]
+    }
+  ]
+}
