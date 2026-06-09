@@ -14,6 +14,13 @@ const toastEl = document.getElementById('toast');
 let DATA = null;
 let showRomaji = localStorage.getItem('romaji') !== 'off';
 
+// 表示言語（各公開URLで window.SEIBI_LANG = 'si' | 'ne' | 'my' を設定。未設定なら英語）
+const LANG = (window.SEIBI_LANG || 'en');
+// その項目の「意味」（母国語優先・なければ英語）
+function meaning(it) { return (it && (it[LANG] || it.en)) || ''; }
+// 母国語表示のとき、補助として英語も出す
+function engHint(it) { return (LANG !== 'en' && it && it.en) ? it.en : ''; }
+
 // ---------- utils ----------
 function h(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; }
 function esc(s) { return (s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
@@ -199,7 +206,8 @@ function wordRow(it) {
         <div class="kana">${esc(it.kana || '')}</div>
         <div class="ja">${esc(it.ja)}</div>
         <div class="romaji">${esc(it.romaji || '')}</div>
-        <div class="en">${esc(it.en || '')}</div>
+        <div class="en">${esc(meaning(it))}</div>
+        ${engHint(it) ? `<div class="enhint">${esc(engHint(it))}</div>` : ''}
       </div>
       <div class="spk">🔊</div>
     </div>`);
@@ -243,7 +251,8 @@ function phraseRow(it) {
         <div class="kana">${esc(it.kana || '')}</div>
         <div class="ja">${esc(it.ja)}</div>
         <div class="romaji">${esc(it.romaji || '')}</div>
-        <div class="en">${esc(it.en || '')}</div>
+        <div class="en">${esc(meaning(it))}</div>
+        ${engHint(it) ? `<div class="enhint">${esc(engHint(it))}</div>` : ''}
         <div class="rec-row"></div>
       </div>
       <div class="spk">🔊</div>
@@ -311,7 +320,8 @@ function renderDialogue(id) {
         <span class="txt">
           <span class="kana">${esc(line.kana || '')}</span>
           <span class="ja">${esc(line.ja)}</span>
-          <span class="en">${esc(line.en || '')}</span>
+          <span class="en">${esc(meaning(line))}</span>
+          ${engHint(line) ? `<span class="enhint">${esc(engHint(line))}</span>` : ''}
         </span>
         <span class="spk">🔊</span>
       </div>`);
@@ -384,9 +394,9 @@ function renderQuiz(groupIdx) {
   const gi = parts[1] != null ? Number(parts[1]) : null;
   if (gi != null && DATA.vocab[gi]) pool = DATA.vocab[gi].items.slice();
   else DATA.vocab.forEach(g => pool.push(...g.items));
-  pool = pool.filter(x => x.en);
+  pool = pool.filter(x => meaning(x));
 
-  const allEn = pool.map(x => x.en);
+  const allEn = pool.map(x => meaning(x));
   const N = Math.min(10, pool.length);
   const questions = shuffle(pool).slice(0, N);
   let idx = 0, score = 0;
@@ -394,8 +404,9 @@ function renderQuiz(groupIdx) {
   function show() {
     if (idx >= questions.length) { showResult(); return; }
     const q = questions[idx];
-    const wrong = shuffle(allEn.filter(e => e !== q.en)).slice(0, 3);
-    const opts = shuffle([q.en, ...wrong]);
+    const qm = meaning(q);
+    const wrong = shuffle(allEn.filter(e => e !== qm)).slice(0, 3);
+    const opts = shuffle([qm, ...wrong]);
     const wrap = h('<div class="quiz-wrap"></div>');
     wrap.appendChild(h(`<div class="quiz-progress">${idx + 1} / ${questions.length}　得点 ${score}</div>`));
     const card = h(`
@@ -412,11 +423,11 @@ function renderQuiz(groupIdx) {
       b.onclick = () => {
         if (b._done) return;
         optsWrap.querySelectorAll('.quiz-opt').forEach(x => x._done = true);
-        const correct = o === q.en;
+        const correct = o === qm;
         if (correct) { b.classList.add('ok'); score++; }
         else {
           b.classList.add('ng');
-          optsWrap.querySelectorAll('.quiz-opt').forEach(x => { if (x.textContent === q.en) x.classList.add('ok'); });
+          optsWrap.querySelectorAll('.quiz-opt').forEach(x => { if (x.textContent === qm) x.classList.add('ok'); });
         }
         card.querySelector('.quiz-ja').hidden = false;
         const next = h(`<button class="btn primary" style="width:100%;margin-top:6px">${idx + 1 < questions.length ? '次へ ›' : '結果を見る'}</button>`);
